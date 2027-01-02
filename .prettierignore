@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.turbo/
+dist/
+build/
+coverage/
+pnpm-lock.yaml
+
+.env
+.env.*
+
+# Preserve original planning documents
+docs/
+**/claude_*
+**/*.pdf
