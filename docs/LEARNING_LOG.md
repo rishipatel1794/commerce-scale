@@ -27,6 +27,13 @@ No learning assessment has been verified. Day 1 targets remain BRD vs SRS, MVP, 
 - Review dates (+1, +3, +7, +21 calendar days): 3 January 2027, 5 January 2027, 9 January 2027, 23 January 2027.
 - Ticket status / unmet checks / owner confirmation: COM-002 In Progress; acceptance and owner confirmation remain pending.
 
+## COM-005 Part A — 2 January 2027
+- Configuration inspected: local Docker Compose PostgreSQL 17 service, loopback host port 5433 by default mapped to container port 5432, `postgres_data` named volume, and a `pg_isready` health check. `POSTGRES_PORT` can override the host port.
+- Environment and scripts: `.env.example` lists the PostgreSQL settings; the ignored local `.env` supplies them. `scripts/db-start.bat` invokes Compose with `up -d --wait postgres`; `scripts/db-stop.bat` invokes `stop postgres` without deleting the volume. Never record or commit credentials.
+- Verification: Docker was unavailable in the documentation environment, so no container start, health, connection, stop or persistence test was performed during this update. Configuration inspection is not runtime verification.
+- Developer learning observations / confidence / skill level: No new observations or self-rating supplied; no mastery level awarded.
+- Ticket status / next step: COM-005 In Progress; Prisma integration, API database connectivity and owner acceptance remain pending.
+
 ## Daily entry (copy for each actual session)
 - Actual date / learning day / sprint / ticket:
 - RECALL: three prompts, my answers and corrections (no notes before answer):
