@@ -1,36 +1,36 @@
 {
-  "name": "commerce-scale",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "dev": "turbo run dev",
-    "build": "turbo run build",
-    "lint": "turbo run lint",
-    "typecheck": "turbo run typecheck",
-    "test": "turbo run test",
-    "format": "prettier --write .",
-    "format:check": "prettier --check ."
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "11.24.0",
-      "onFail": "download"
-    }
-  },
-  "packageManager": "pnpm@11.24.0",
-  "type": "module",
-  "devDependencies": {
-    "@eslint/js": "10.0.1",
-    "eslint": "10.17.0",
-    "eslint-config-prettier": "10.3.0",
-    "prettier": "3.10.3",
-    "turbo": "2.11.19",
-    "typescript": "6.0.3",
-    "typescript-eslint": "8.79.0"
-  }
+	"name": "commerce-scale",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"dev": "turbo run dev",
+		"build": "turbo run build",
+		"lint": "turbo run lint",
+		"typecheck": "turbo run typecheck",
+		"test": "turbo run test",
+		"format": "prettier --write .",
+		"format:check": "prettier --check ."
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "11.24.0",
+			"onFail": "download"
+		}
+	},
+	"packageManager": "pnpm@11.24.0",
+	"type": "module",
+	"devDependencies": {
+		"@eslint/js": "10.0.1",
+		"eslint": "10.17.0",
+		"eslint-config-prettier": "10.3.0",
+		"prettier": "3.10.3",
+		"turbo": "2.11.19",
+		"typescript": "6.0.3",
+		"typescript-eslint": "8.79.0"
+	}
 }

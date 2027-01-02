@@ -5,6 +5,12 @@
 ## Test levels and safety
 Unit tests for business rules; integration with isolated PostgreSQL; Supertest API tests; Playwright web journeys; OpenAPI contract checks; k6 gradual load; authorized OWASP ZAP only on our local app. Use synthetic data, disposable DB/branch, loopback targets, bounded concurrency, known reset, and no real credentials or payments. Never put knowingly flawed logic into the real project. Record expected vs observed separately; regression requires a passing actual rerun and owner confirmation.
 
+## Postman API checks
+Maintain the version-controlled Postman collection and a secret-free local environment in `postman/`. Every new or modified API must have corresponding collection requests, including assertions for relevant successful and failing cases. Derive request details and expected behavior from the existing API contracts; do not invent endpoints or response semantics. Keep secrets out of the collection, environment, logs and commits.
+
+## Verification automation
+Use `scripts/verify.bat` for formatting checks, type checking, linting, tests and building. Its optional `--fix` argument runs automatic formatting before the checks. Reusable Windows batch commands belong in `scripts/`. Automation must stop at the first failing step and return a non-zero exit code on failure. Never introduce paid dependencies.
+
 Performance: first single-user smoke, then 10, 25, 50, 100, 250, 500, 1,000 VUs only if measured safe (§37.10). Above that only with evidence; stop at unsafe CPU/RAM/disk pressure, errors or latency deterioration. Measure environment, dataset, latency percentiles, throughput, errors and resources; no local-to-production capacity claim. See PERFORMANCE_REPORT.md.
 
 ## Predict → Break → Observe → Fix labs
