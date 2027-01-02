@@ -1,0 +1,36 @@
+{
+	"info": {
+		"_postman_id": "1d019dd5-daab-4dda-b69a-266ba6044558",
+		"name": "CommerceScale",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40797020"
+	},
+	"item": [
+		{
+			"name": "Health Check",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/api/v1/health",
+					"host": ["{{base_url}}"],
+					"path": ["api", "v1", "health"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Invalid Route",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/invalid",
+					"host": ["{{base_url}}"],
+					"path": ["invalid"]
+				}
+			},
+			"response": []
+		}
+	]
+}
