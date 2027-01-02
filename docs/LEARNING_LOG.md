@@ -4,6 +4,28 @@
 
 No learning assessment has been verified. Day 1 targets remain BRD vs SRS, MVP, modular monolith, shared API, ADR, acceptance criteria and docs-as-code. Record evidence, never assume that reading or attending proves a skill.
 
+## Day 2 entry — 2 January 2027
+- Actual date / learning day / sprint / ticket: 2 January 2027 / Day 2 / Sprint 01 / COM-002.
+- Concepts covered:
+  - Traditional monoliths deploy as one application; modular monoliths keep a single deployable while enforcing internal module boundaries; microservices split independently deployable services and introduce distributed-system trade-offs.
+  - A monorepo keeps related projects in one repository; polyrepos keep projects in separate repositories.
+  - pnpm workspaces organize packages in one repository; `workspace:*` links local workspace packages; shared packages hold reusable code; Turborepo orchestrates package tasks and caching.
+  - Shared TypeScript configuration centralizes compiler conventions; shared API response types help consumers agree on response shapes.
+  - Prettier formats code, ESLint identifies and enforces code-quality rules, and TypeScript checks types.
+  - Native executable failures can surface through Node.js child processes; Windows Code Integrity and digital signatures can affect executable launch policy.
+  - Dependency compatibility includes supported version ranges; peer dependencies express compatibility expectations with a host package rather than bundling it.
+- Environment / hardware: Intel Core Ultra 5 322, 6 cores / 6 logical processors; 15.61 GB available physical memory capacity, 5.61 GB free at measurement; C: 109.87 GB free, D: 196.65 GB free. Node.js 24.20.0, npm 11.19.0, pnpm 11.24.0, Git 2.55.0.windows.5. Turborepo 2.11.19 verified working. WSL2 configured as default; Ubuntu installed.
+- Debugging incidents:
+  1. Turbo initially failed with `spawn UNKNOWN` (errno -4094). Direct execution was blocked by Windows Application Control; Code Integrity Events 3077 and 3033 confirmed the restriction, Authenticode status was `NotSigned`, and the policy was identified as Windows Smart App Control. Later, `pnpm exec turbo --version` returned 2.11.19 successfully. No security-settings change is assumed or recorded.
+  2. TypeScript 7.1.2 was incompatible with the installed typescript-eslint 8.79.0 standard setup. ESLint 10.17.0 was installed. The proposed command was `pnpm add -Dw -E typescript@6.0`; the owner reported completion. The local root manifest currently pins TypeScript 6.0.3. The owner did not supply the exact resolved patch version or test output at the time of reporting; see the separately recorded Day 2 validation results in PROJECT_STATUS.md.
+- Preferred learning format: batch explanations, practical commands, debugging exercises and answers rather than waiting for individual quiz responses.
+- RECALL / PREDICT / BUILD / BREAK / FIX / EXPLAIN: No separate answer, prediction, exercise, or teach-back evidence recorded.
+- RECORD: Day 2 concepts and setup are recorded above; repository validation and commit evidence are in PROJECT_STATUS.md.
+- Confidence (self-rated 1–5, not mastery):
+- Skill and proposed level / qualifying evidence / owner confirmation:
+- Review dates (+1, +3, +7, +21 calendar days): 3 January 2027, 5 January 2027, 9 January 2027, 23 January 2027.
+- Ticket status / unmet checks / owner confirmation: COM-002 In Progress; acceptance and owner confirmation remain pending.
+
 ## Daily entry (copy for each actual session)
 - Actual date / learning day / sprint / ticket:
 - RECALL: three prompts, my answers and corrections (no notes before answer):
@@ -48,6 +70,6 @@ For each actual first learning date D, schedule D+1, D+3, D+7 and D+21 calendar 
 
 | Skill / evidence | Learning date D | +1 due | +3 due | +7 due | +21 due | Actual review date + outcome | Next action |
 |---|---|---|---|---|---|---|---|
-| | | | | | | | |
+| COM-002 concepts and workspace/tooling learning session | 2 Jan 2027 | 3 Jan 2027 | 5 Jan 2027 | 9 Jan 2027 | 23 Jan 2027 | Pending | Recall, explain, apply and retest/teach; record evidence and owner confirmation |
 
-No reviews are scheduled until an actual learning date is provided. Update PROJECT_STATUS.md with the due/overdue items each session.
+Update PROJECT_STATUS.md with the due/overdue items each session. Reviews remain pending until attempted and supported by evidence.
